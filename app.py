@@ -171,11 +171,6 @@ class FaceLandmarkDetector:
             refine_landmarks=True,
             min_detection_confidence=0.5,
         )
-pose = mp.solutions.pose.Pose(
-    static_image_mode=True,
-    model_complexity=0,
-    min_detection_confidence=0.5,
-)
         self._lock = threading.Lock()
 
     def detect(self, frame):
