@@ -49,6 +49,9 @@ class ProductCatalog:
             19: CatalogProduct(19, "bracelet", "bangle"),
             20: CatalogProduct(20, "bracelet", "bangle"),
             21: CatalogProduct(21, "bracelet", "bangle"),
+            22: CatalogProduct(22, "necklace", "necklace", "DesignerNecklace1.jpg"),
+            23: CatalogProduct(23, "necklace", "necklace", "DesignerNecklace2.jpg"),
+            24: CatalogProduct(24, "necklace", "necklace", "DesignerNecklace3.jpg"),
         }
 
     def get(self, product_id):

@@ -12,6 +12,7 @@ const products = [
   { id: 10, name: 'Tiny Glint', category: 'Nose rings', price: 24, badge: '', image: 'photo-1535632066927-ab7c9ab60908', alt: 'Tiny polished gold hoop' },
   { id: 11, name: 'Second-Skin Huggies', category: 'Earrings', price: 46, badge: 'Bestseller', image: 'photo-1611591437281-460bfbe1220a', alt: 'Close-fitting gold huggie earrings' },
   { id: 12, name: 'Good Luck Bangle', category: 'Bracelets', price: 58, badge: 'Just in', image: 'photo-1611652022419-a9419f74343d', alt: 'Simple gold bangle bracelet' },
+  { id: 22, name: 'Designer Necklace 1', category: 'Necklaces', price: 78, badge: 'Bestseller', image: '/assets/necklace_sources/DesignerNecklace1.jpg', alt: 'Gold alloy designer necklace' }
 ];
 
 const grid = document.querySelector('#product-grid');
@@ -220,6 +221,9 @@ class ProductCatalog {
       { id: 19, name: 'Ember Stone Bangle', category: 'Bracelets', price: 86, badge: 'Just in', image: 'assets/bracelet_sources/ember-stone.svg', alt: 'Gold bangle with a warm oval gemstone setting' },
       { id: 20, name: 'Solstice Open Cuff', category: 'Bracelets', price: 68, badge: '', image: 'assets/bracelet_sources/solstice-cuff.svg', alt: 'Sculptural open gold cuff bracelet' },
       { id: 21, name: 'Keepsake Charm Bangle', category: 'Bracelets', price: 78, badge: 'Bestseller', image: 'assets/bracelet_sources/keepsake-charm.svg', alt: 'Fine gold bangle with a small hanging charm' },
+      { id: 22, name: 'Designer Necklace 1', category: 'Necklaces', price: 78, badge: 'Bestseller', image: '/assets/necklace_sources/DesignerNecklace1.jpg', alt: 'Gold alloy designer necklace' },
+      { id: 23, name: 'Designer Necklace 2', category: 'Necklaces', price: 78, badge: 'Bestseller', image: '/assets/necklace_sources/DesignerNecklace2.jpg', alt: 'Gold alloy designer necklace 2' },
+      { id: 24, name: 'Designer Necklace 3', category: 'Necklaces', price: 78, badge: 'Bestseller', image: '/assets/necklace_sources/DesignerNecklace3.jpg', alt: 'Gold alloy designer necklace 3' }
     ];
 					   
   }
