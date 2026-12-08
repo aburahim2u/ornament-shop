@@ -465,8 +465,8 @@ class JewelryCompositor:
 
         necklace = self._assets.load_necklace(product.source, product.crop_top)
         necklace_height, necklace_width = necklace.shape[:2]
-        top_y = int(chin[1] + face_width * 0.10)
-        target_width = min(int(face_width * 1.4), int(width * 0.9))
+        top_y = int(chin[1] + face_width * 0.06)
+        target_width = min(int(face_width * 1.15), int(width * 0.9))
         target_height = int(target_width * necklace_height / necklace_width)
         if target_height > height - top_y:
             target_height = height - top_y
